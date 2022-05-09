@@ -14,3 +14,4 @@
 
 + Відеокарта https://uk.wikipedia.org/wiki/Дискретна_математика
 + Урок сольфеджіо https://uk.wikipedia.org/wiki/Методи_інженерного_творення
++ [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
