@@ -12,6 +12,8 @@
 
 > 7 notes records
 
+[Програма](https://getcomposer.org/)
+
 + Відеокарта https://uk.wikipedia.org/wiki/Дискретна_математика
 + Урок сольфеджіо https://uk.wikipedia.org/wiki/Методи_інженерного_творення
 + Жанр https://uk.wikipedia.org/wiki/Когнітивна_наука
