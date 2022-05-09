@@ -13,3 +13,4 @@
 > 7 notes records
 
 + Відеокарта https://uk.wikipedia.org/wiki/Дискретна_математика
++ Урок сольфеджіо https://uk.wikipedia.org/wiki/Методи_інженерного_творення
