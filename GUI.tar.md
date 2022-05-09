@@ -11,3 +11,5 @@
 > docs and mans
 
 > 7 notes records
+
++ Відеокарта https://uk.wikipedia.org/wiki/Дискретна_математика
