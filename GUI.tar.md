@@ -18,3 +18,6 @@
 + Урок сольфеджіо https://uk.wikipedia.org/wiki/Методи_інженерного_творення
 + Жанр https://uk.wikipedia.org/wiki/Когнітивна_наука
 + [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
+
+> «Party in the sixty, had to the slide through<br>
+> [This is](https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%81%D0%BF-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0) what I ride to» (c)
