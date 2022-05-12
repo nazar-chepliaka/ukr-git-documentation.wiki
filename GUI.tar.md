@@ -1,5 +1,5 @@
 > _«Party in the sixty, had to the slide through_<br>
-> _[This is](https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%81%D0%BF-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0) [what](https://en.wikipedia.org/wiki/Computation) [I ride](https://en.wikipedia.org/wiki/Computer) [to](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%96_%D0%BD%D0%B0%D1%83%D0%BA%D0%B8)»_
+> _[This](https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D1%81%D0%BF-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0) [is](https://en.wikipedia.org/wiki/Computation) [what I ride](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80) [to](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9A%D0%BE%D0%BC%D0%BF%27%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%96_%D0%BD%D0%B0%D1%83%D0%BA%D0%B8)»_
 
 ```
 > Arduino Uno Starter Kit
