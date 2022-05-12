@@ -14,5 +14,5 @@
 
 + Відеокарта https://uk.wikipedia.org/wiki/Дискретна_математика
 + Урок сольфеджіо https://uk.wikipedia.org/wiki/Методи_інженерного_творення
-+ Жанр https://uk.wikipedia.org/wiki/Когнітивна_наука
++ [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
 + [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
