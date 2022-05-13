@@ -6,7 +6,7 @@
 - [ ] Apache 2 templates
 - [ ] 3d math engine
 - [ ] repository 4 challenges
-- [ ] perfect fifth RTE modeling tool
+- [ ] [perfect](https://uk.wikipedia.org/wiki/HMI) fifth RTE modeling tool
 - [ ] docs and mans
 - [x] 7 notes records
 
