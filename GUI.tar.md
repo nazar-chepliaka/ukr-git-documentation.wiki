@@ -24,7 +24,7 @@
    - Множина художніх образів обмежена доступними офіційними виданнями (Згідно з ДСТУ 3017:2015);
    - Множина правил виведення обмежена офіційними: аксіомами, теоремами, законами;
 
-+ Фіоритура <sup>[\\вікі](https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)</sup>і<sup>[інф.\/](https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BE%D1%80%D0%B8%D1%82%D1%83%D1%80%D0%B0)</sup> [лаштунки](https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F)) 
++ Фіоритура <sup>[\\вікі](https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)</sup>і<sup>[інф.\/](https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BE%D1%80%D0%B8%D1%82%D1%83%D1%80%D0%B0)</sup> [лаштунки](https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F)).
 
 <img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
 
