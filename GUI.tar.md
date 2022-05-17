@@ -23,3 +23,6 @@
    - Множина похідних слів обмежена загальновизнаними соціолектами;
    - Множина художніх образів обмежена доступними офіційними виданнями (Згідно з ДСТУ 3017:2015);
    - Множина правил виведення обмежена офіційними: аксіомами, теоремами, законами;
+
+<img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
+
