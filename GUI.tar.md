@@ -12,7 +12,7 @@
 
 [Програма](https://getcomposer.org/)
 
-+ Відеокліп https://uk.wikipedia.org/wiki/Дискретна_математика
++ [Відеокліп](https://youtube.com/clip/UgkxzcXVvAvz6eaAH2tXve2yaAPO1atwPNUx) https://uk.wikipedia.org/wiki/Дискретна_математика
 + [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
 + [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
 
