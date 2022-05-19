@@ -16,7 +16,7 @@
 + [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
 + [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
 
-[Урок сольфеджіо](https://uk.wikipedia.org/wiki/Методи_інженерного_творення)
+[Урок](https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B8) [сольфеджіо](https://uk.wikipedia.org/wiki/Методи_інженерного_творення)
 
 + [Стилістична](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D0%BD%D0%BE_%D0%9E%D0%B2%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%B0) [фігура](https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80) https://uk.wikipedia.org/wiki/Рамковий_аналіз
    - Множина слів обмежена офіційним словником;
