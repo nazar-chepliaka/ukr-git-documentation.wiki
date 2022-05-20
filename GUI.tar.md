@@ -28,3 +28,5 @@
 
 <img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
 
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/tree-sketch.svg" width="420">
+
