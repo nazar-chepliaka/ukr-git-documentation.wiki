@@ -1,6 +1,6 @@
 > _«what was ["miracle"](https://youtu.be/kHBcVlqpvZ8) and god sent, [then](https://www.adaptedmind.com/), is no more than science [today](https://github.com/learn-anything/learn-anything)[»](https://youtu.be/OmJ-4B-mS-Y)_<sup>[\[1\]](https://uk.wikipedia.org/wiki/%D0%95%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0)</sup>
 
-A - поточні координати виокремленої частини простору (значення включає найбільший належний визначеній множині скаляр t, що відображає кількість людочасу між "[Великим вибухом](https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B1%D1%83%D1%85)" і постановленим обмеженням).
+A - поточні координати виокремленої частини простору (значення включає найбільший з області значень скаляр t, що відображає кількість людочасу між "[Великим вибухом](https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B1%D1%83%D1%85)" і постановленим обмеженням).
 
 Примітка: Квантифікація — Вікіпедія. URL: https://uk.wikipedia.org/wiki/Квантифікація (дата звернення: 11.05.2022).
 
