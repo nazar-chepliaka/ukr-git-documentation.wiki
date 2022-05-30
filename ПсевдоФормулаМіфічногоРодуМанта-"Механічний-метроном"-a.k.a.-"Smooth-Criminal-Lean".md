@@ -6,7 +6,7 @@ A - поточні координати виокремленої частини 
 
 Примітки: 
 1. Квантифікація — Вікіпедія. URL: https://uk.wikipedia.org/wiki/Квантифікація (дата звернення: 11.05.2022).
-2. Уявне зображення [гіперо-гіпонімії](https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%B5%D1%80%D0%BE-%D0%B3%D1%96%D0%BF%D0%BE%D0%BD%D1%96%D0%BC%D1%96%D1%8F) у вигляді прямих кутів [рівнобедрених прямокутних трикутників](https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B2%D0%BD%D0%BE%D0%B1%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B8%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%BA)
+2. Уявне зображення [гіперо-гіпонімії](https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%BF%D0%B5%D1%80%D0%BE-%D0%B3%D1%96%D0%BF%D0%BE%D0%BD%D1%96%D0%BC%D1%96%D1%8F) у вигляді прямих кутів [рівнобедрених прямокутних трикутників](https://uk.wikipedia.org/wiki/%D0%A0%D1%96%D0%B2%D0%BD%D0%BE%D0%B1%D0%B5%D0%B4%D1%80%D0%B5%D0%BD%D0%B8%D0%B9_%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B8%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%BA).
 
 <p align="center"><img title="Ескіз. 2nd point of view: «Shawarma is getting ready»" alt="Ескіз. 2nd point of view: «Shawarma is getting ready»" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/imagery-sketch.svg" width="420"><img title="RESPECt + Екстернальний окіл циклоїдної луски" alt="Ескіз візуалізації" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-sketch.svg" width="420"></p>
 
