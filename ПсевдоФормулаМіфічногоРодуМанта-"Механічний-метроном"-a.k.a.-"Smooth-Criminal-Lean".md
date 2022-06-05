@@ -1,6 +1,6 @@
 > _«what was ["miracle"](https://youtu.be/kHBcVlqpvZ8) and god sent, [then](https://www.adaptedmind.com/), is no more than science [today](https://github.com/learn-anything/learn-anything)[»](https://youtu.be/OmJ-4B-mS-Y)_<sup>[\[1\]](https://uk.wikipedia.org/wiki/%D0%95%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0)</sup>
 
-<p align="center"><img alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"></p>
+<p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"></p>
 
 A - поточні координати виокремленої частини простору (включають найбільший з розглядаємої [області значень](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D1%8C) скаляр t, що відображає кількість людочасу між "[Великим вибухом](https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B1%D1%83%D1%85)" і постановленим обмеженням).
 
