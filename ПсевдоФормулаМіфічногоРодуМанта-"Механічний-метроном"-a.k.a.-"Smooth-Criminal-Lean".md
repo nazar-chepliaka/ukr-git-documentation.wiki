@@ -10,7 +10,7 @@ A - поточні координати виокремленої частини 
 
 <p align="center"><img title="Ескіз. 2nd point of view: «Shawarma is getting ready»" alt="Ескіз. 2nd point of view: «Shawarma is getting ready»" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/imagery-sketch.svg" width="1"><img title="RESPECt + Екстернальний окіл циклоїдної луски" alt="Ескіз візуалізації" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-sketch.svg" width="1"></p>
 
-<p align="center"><img title="Інтерференційний візерунок" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/drawing.svg"></p>
+<p align="center"><img title="Інтерференційний візерунок" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/drawing-piano.svg"></p>
 
 <p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png" width="1"></p>
 
