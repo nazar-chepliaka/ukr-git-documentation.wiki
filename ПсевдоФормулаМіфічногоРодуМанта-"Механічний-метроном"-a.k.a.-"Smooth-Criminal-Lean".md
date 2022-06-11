@@ -12,7 +12,7 @@ A - поточні координати виокремленої частини 
 
 <p align="center"><img title="Інтерференційний візерунок" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/drawing.svg"></p>
 
-<p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png"></p>
+<p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png" width="1"></p>
 
 <p align="center"><img title="Вказівник" alt="Вказівник" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/reference.svg" width="320"></p>
 
