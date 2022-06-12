@@ -10,23 +10,27 @@
 - [ ] docs and mans
 - [x] 7 notes records
 
-[Програма](https://getcomposer.org/)
++ [Програма](https://getcomposer.org/)
 
-* [Відеокліп](https://youtube.com/clip/UgkxzcXVvAvz6eaAH2tXve2yaAPO1atwPNUx) https://uk.wikipedia.org/wiki/Дискретна_математика
-* [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
-* [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
+   * [Презентаційний відеокліп](https://youtube.com/clip/UgkxzcXVvAvz6eaAH2tXve2yaAPO1atwPNUx) https://uk.wikipedia.org/wiki/Дискретна_математика
 
-[Урок](https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B8) [сольфеджіо](https://uk.wikipedia.org/wiki/Методи_інженерного_творення) https://uk.wikipedia.org/wiki/Евристика
+   * [Урок](https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B8) [сольфеджіо](https://uk.wikipedia.org/wiki/Методи_інженерного_творення) https://uk.wikipedia.org/wiki/Евристика
 
-+ [Стилістична](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D0%BD%D0%BE_%D0%9E%D0%B2%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%B0) [фігура](https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80) https://uk.wikipedia.org/wiki/Рамковий_аналіз
-   - Множина слів обмежена офіційним словником;
-   - Множина похідних слів обмежена [загальновизнаними соціолектами](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%BE%D0%B1%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8);
-   - Множина художніх образів обмежена доступними офіційними виданнями (Згідно з ДСТУ 3017:2015);
-   - Множина правил [виведення](https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D0%B5%D0%B2%D0%B0_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D1%8F) обмежена офіційними: аксіомами, теоремами, законами;
+      * [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
 
-Фіоритура <sup>[\\вікі](https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B5_%D1%80%D1%96%D1%88%D0%B5%D0%BD%D0%BD%D1%8F)</sup>і<sup>[інф.\/](https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BE%D1%80%D0%B8%D1%82%D1%83%D1%80%D0%B0)</sup> [її](https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B0) [лаштунки](https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F))[~~...~~](https://youtu.be/kt3jPiUs5MM)
+      * [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
 
+      + [Стилістична](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D0%BD%D0%BE_%D0%9E%D0%B2%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%B0) [фігура](https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80) https://uk.wikipedia.org/wiki/Рамковий_аналіз
+         - Множина слів обмежена офіційним словником;
+         - Множина похідних слів обмежена [загальновизнаними соціолектами](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%BE%D0%B1%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8);
+         - Множина художніх образів обмежена доступними офіційними виданнями (Згідно з ДСТУ 3017:2015);
+         - Множина правил [виведення](https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D0%B5%D0%B2%D0%B0_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D1%8F) обмежена офіційними: аксіомами, теоремами, законами;<a href="#exp"><sup>[1]</sup></a>
+<hr></hr>
+<p id="exp">
+Фіоритура <sup><a href="https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B5_%D1%80%D1%96%D1%88%D0%B5%D0%BD%D0%BD%D1%8F">\вікі</a></sup>і<sup><a href="https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BE%D1%80%D0%B8%D1%82%D1%83%D1%80%D0%B0">інф./</a></sup> <a href="https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B0">її</a> <a href="https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F)">лаштунки</a><a href="https://youtu.be/kt3jPiUs5MM"><s>...</s></a> <img class="emoji" alt="leftwards_arrow_with_hook" height="20" width="20" src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">
+</p>
+<p>
 <img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
 
 <img alt="Два кольори" title="«playing for keeps» (Someone said)" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/tree-sketch.png" width="420">
-
+</p>
