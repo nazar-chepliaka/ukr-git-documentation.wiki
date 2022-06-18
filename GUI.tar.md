@@ -32,5 +32,7 @@
 <p>
 <img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
 
-<img alt="Два кольори" title="«playing for keeps» (Someone said)" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/tree-sketch.png" width="420">
+<img alt="Два кольори" title="«playing for keeps» (Someone said)" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/poster-sketch.png" width="420">
 </p>
+
+<img alt="by-the-way.jpg" title="by-the-way.jpg" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/by-the-way.jpg" width="420">
