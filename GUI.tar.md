@@ -21,7 +21,7 @@
       * [Композиція](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
 
       + [Стилістична](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D0%BD%D0%BE_%D0%9E%D0%B2%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%B0) [фігура](https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80) https://uk.wikipedia.org/wiki/Рамковий_аналіз
-         - Множина слів [обмежена](https://uk.wikipedia.org/wiki/Дискретна_математика) офіційним словником;
+         - [Множина слів обмежена](https://uk.wikipedia.org/wiki/Дискретна_математика) офіційним словником;
          - Множина [похідних слів](https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF%D1%96%D1%8F) обмежена [загальновизнаними соціолектами](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%BE%D0%B1%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8);
          - [Множина художніх образів](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D1%96%D1%8F) обмежена доступними офіційними виданнями (Згідно з ДСТУ 3017:2015);
          - Множина правил [виведення](https://uk.wikipedia.org/wiki/%D0%91%D1%83%D0%BB%D0%B5%D0%B2%D0%B0_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D1%8F) обмежена офіційними: аксіомами, теоремами, законами;
