@@ -12,7 +12,7 @@
 
 + [Програма](https://getcomposer.org/) https://uk.wikipedia.org/wiki/Дискретна_математика
 
-   * [Відеокліп](https://youtube.com/clip/UgkxzcXVvAvz6eaAH2tXve2yaAPO1atwPNUx) https://uk.wikipedia.org/wiki/Сліпа_пляма_упереджень
+   * [ВідеоКліп](https://youtube.com/clip/UgkxzcXVvAvz6eaAH2tXve2yaAPO1atwPNUx) https://uk.wikipedia.org/wiki/Сліпа_пляма_упереджень
 
    * [Урок](https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0_%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B8) [сольфеджіо](https://uk.wikipedia.org/wiki/Методи_інженерного_творення) https://uk.wikipedia.org/wiki/Евристика
 
