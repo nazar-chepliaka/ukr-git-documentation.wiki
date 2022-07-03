@@ -11,7 +11,7 @@
 
       * [Жанр](https://youtu.be/J-ilgA_XNI0) https://uk.wikipedia.org/wiki/Когнітивна_наука
 
-      * [Приклад](https://uk.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%96%D1%87%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%8F) [твору](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) https://en.wikipedia.org/wiki/Round-trip_engineering
+      * [Приклад](https://uk.wikipedia.org/wiki/Діаграма_класів#Композиція) [твору](https://uk.wikipedia.org/wiki/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%96%D1%87%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%86%D1%96%D1%8F) https://en.wikipedia.org/wiki/Round-trip_engineering
 
       + [Стилістична](https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BA%D0%BD%D0%BE_%D0%9E%D0%B2%D0%B5%D1%80%D1%82%D0%BE%D0%BD%D0%B0) [фігура](https://uk.wikipedia.org/wiki/%D0%90%D0%BA%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80) https://uk.wikipedia.org/wiki/Рамковий_аналіз
          - [Множина слів обмежена](https://uk.wikipedia.org/wiki/Дискретна_математика) офіційним словником;
