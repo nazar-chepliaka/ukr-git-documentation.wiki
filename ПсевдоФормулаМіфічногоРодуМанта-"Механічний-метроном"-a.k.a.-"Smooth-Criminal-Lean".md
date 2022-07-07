@@ -1,5 +1,7 @@
 > _«what was ["miracle"](https://youtu.be/kHBcVlqpvZ8) and god sent, [then](https://www.adaptedmind.com/), is no more than science [today](https://github.com/learn-anything/learn-anything)»_<sup>[\[1\]](https://uk.wikipedia.org/wiki/%D0%95%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0)</sup>
 
+<p align="center"><img title="Натяк" alt="https://uk.wikipedia.org/wiki/Шаблон:Сирий_переклад" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png"></p>
+
 <p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"><img title="Руханка" alt="Теорема Піфагора" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-drawing.svg" width="320"></p>
 
 A - поточні координати виокремленої частини простору (включають найбільший з розглядаємої [області значень](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D1%8C) скаляр t, що відображає кількість людочасу між "[Великим вибухом](https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B1%D1%83%D1%85)" і постановленим обмеженням).
@@ -18,5 +20,3 @@ A - поточні координати виокремленої частини 
 
 <p align="center"><img title="This file is licensed under the Creative Commons https://en.wikipedia.org/wiki/en:Creative_Commons Attribution-Share Alike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/deed.en license." alt="https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png#/media/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/licensed.png"></p>
 
-
-<p align="center"><img title="Натяк" alt="https://uk.wikipedia.org/wiki/Шаблон:Сирий_переклад" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png"></p>
