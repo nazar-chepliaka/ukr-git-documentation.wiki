@@ -1,6 +1,8 @@
 > _«what was ["miracle"](https://youtu.be/kHBcVlqpvZ8) and god sent, [then](https://www.adaptedmind.com/), is no more than science [today](https://github.com/learn-anything/learn-anything)»_<sup>[\[1\]](https://uk.wikipedia.org/wiki/%D0%95%D1%81%D1%82%D0%B5%D1%82%D0%B8%D0%BA%D0%B0)</sup>
 
-<p align="center"><img title="Натяк" alt="https://uk.wikipedia.org/wiki/Шаблон:Сирий_переклад" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png"></p>
+<p align="center">
+<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png">
+<img title="Натяк" alt="https://uk.wikipedia.org/wiki/Шаблон:Сирий_переклад" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png"></a></p>
 
 <p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"><img title="Руханка" alt="Теорема Піфагора" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-drawing.svg" width="320"></p>
 
