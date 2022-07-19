@@ -23,9 +23,6 @@ A - поточні координати виокремленої частини 
 <p align="center"><img title="This file is licensed under the Creative Commons https://en.wikipedia.org/wiki/en:Creative_Commons Attribution-Share Alike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/deed.en license." alt="https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png#/media/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/licensed.png"></p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/293579275_738688724125931_4287906545624080997_n.jpg">
-</p>
-<p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
 </p>
 
