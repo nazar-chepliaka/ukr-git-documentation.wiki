@@ -25,3 +25,7 @@ A - поточні координати виокремленої частини 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/293579275_738688724125931_4287906545624080997_n.jpg">
 </p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
+</p>
+
