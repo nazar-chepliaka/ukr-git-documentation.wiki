@@ -25,6 +25,8 @@ P.S. зображення вищезгаданої структури у виг�
 
 <p align="center"><img title="Інтерференційний візерунок «Piano»" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/drawing-piano.svg"></p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"></p>
+
 <p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png" width="1"></p>
 
 <p align="center"><img title="Вказівник" alt="Вказівник" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/reference.svg" width="320"></p>
