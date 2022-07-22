@@ -38,4 +38,4 @@ P.S. зображення вищезгаданої структури у виг�
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
 </p>
-
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-51-02.png">
