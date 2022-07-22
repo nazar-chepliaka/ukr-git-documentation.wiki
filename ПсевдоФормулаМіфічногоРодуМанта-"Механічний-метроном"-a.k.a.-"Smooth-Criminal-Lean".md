@@ -22,6 +22,9 @@ A - умовне позначення [методологічно](https://uk.wi
 
 P.S. зображення вищезгаданої структури у вигляді "[Вавилонської](https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B5%D0%B6%D0%B0) [піраміди](https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%80%D0%B0%D0%BC%D1%96%D0%B4%D0%B0_(%D0%B3%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D1%96%D1%8F)) задоволених [потреб](https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%80%D0%B0%D0%BC%D1%96%D0%B4%D0%B0_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1_%D0%90%D0%B1%D1%80%D0%B0%D0%B3%D0%B0%D0%BC%D0%B0_%D0%9C%D0%B0%D1%81%D0%BB%D0%BE%D1%83)" яка має [правильний трикутник](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B8%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%BA) серед бічних граней - не задача...
 
+<p align="center">«Моніторинг даних»</p>
+<p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"></p>
+
 <p align="center"><img title="Ескіз. 2nd point of view: «Shawarma is getting ready»" alt="Ескіз. 2nd point of view: «Shawarma is getting ready»" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/imagery-sketch.svg" width="1"><img title="RESPECt + Екстернальний окіл циклоїдної луски" alt="Ескіз візуалізації" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-sketch.svg" width="1"></p>
 
 <p align="center"><a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"><img title="Інтерференційний візерунок «Piano»" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"></a></p>
