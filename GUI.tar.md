@@ -22,6 +22,9 @@
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/1.png">
 </p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/2.png">
+</p>
 <p id="exp">
 <a href="https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%88%D0%B0%D0%BF">Фіоритура</a> <del>//<a href="https://uk.wikipedia.org/wiki/Канбан_(розробка)">lies in</a>\\</del> <sup><a href="https://uk.wikipedia.org/wiki/%D0%A4%D1%96%D0%BE%D1%80%D0%B8%D1%82%D1%83%D1%80%D0%B0"><2</a></sup><a href="https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%BA%D0%B0-22_(%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B0)">і</a><sup><a href="https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B5_%D1%80%D1%96%D1%88%D0%B5%D0%BD%D0%BD%D1%8F">2></a></sup> <a href="https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B0">її</a> <a href="https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F)">лаштунки</a><a href="https://youtu.be/kt3jPiUs5MM"><s>..</s></a> <img class="emoji" alt="leftwards_arrow_with_hook" height="20" width="20" src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">
 </p>
