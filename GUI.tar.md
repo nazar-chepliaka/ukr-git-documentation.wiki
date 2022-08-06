@@ -41,7 +41,5 @@
 
 ## Старі новини
 <p align="center">
-<img width="298" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-47.jpg">
-<img width="298" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-45.jpg">
-<img width="298" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-42.jpg">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/collage.jpg">
 </p>
