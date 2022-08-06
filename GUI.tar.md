@@ -38,3 +38,10 @@
 <p>
 <img alt="by-the-way.jpg" title="by-the-way.jpg" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/by-the-way.jpg" width="420">
 <p>
+
+## Старі новини
+<p align="center">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-47.jpg">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-45.jpg">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/old-news/photo_2022-08-06_12-37-42.jpg">
+</p>
