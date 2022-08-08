@@ -59,3 +59,6 @@ P.S. зображення вищезгаданої структури у виг�
 <p>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/collage.jpg">
 </p>
+<p align="center">
+<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"></a>
+</p>
