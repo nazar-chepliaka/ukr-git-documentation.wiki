@@ -4,7 +4,7 @@
 <a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png">
 <img title="Натяк на макетну філософію програмувальної зв`язності" alt="https://uk.wikipedia.org/wiki/Шаблон:Сирий_переклад" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-07_11-36-47.png"></a></p>
 
-<p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"><img title="Руханка" alt="Теорема Піфагора" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-drawing.svg" width="320"></p>
+<p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"><img title="Руханка «Шукання ікса тіпа по-Піфагорівськи»" alt="Теорема Піфагора" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-drawing.svg"  width="320"></p>
 
 ## Вихідні дані
 
@@ -60,5 +60,5 @@ P.S. зображення вищезгаданої структури у виг�
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/collage.jpg">
 </p>
 <p align="center">
-<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png" title="Руханка «Човниковий біг від уточнення до видозміни за замовчуванням»"></a>
+<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png" title="Руханка «Видозміна<->уточнення», а.б.о. «Човниковий біг від уточнення до видозміни за замовчуванням»"></a>
 </p>
