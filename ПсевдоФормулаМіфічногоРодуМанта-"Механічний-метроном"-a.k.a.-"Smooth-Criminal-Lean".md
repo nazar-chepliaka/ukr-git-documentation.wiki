@@ -57,10 +57,10 @@ P.S. зображення вищезгаданої структури у виг�
 
 [Продукційна модель](https://uk.m.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D0%B9%D0%BD%D0%B0_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C): якщо потрібні адекватні рішення, то потрібні адекватні задачі.
 
+<p align="center">
+<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png" title="Руханка «Видозміна<->уточнення», а.б.о. «Човниковий біг від уточнення до видозміни за замовчуванням»"></a>
+</p>
 
 <p>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/collage.jpg">
-</p>
-<p align="center">
-<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png" title="Руханка «Видозміна<->уточнення», а.б.о. «Човниковий біг від уточнення до видозміни за замовчуванням»"></a>
 </p>
