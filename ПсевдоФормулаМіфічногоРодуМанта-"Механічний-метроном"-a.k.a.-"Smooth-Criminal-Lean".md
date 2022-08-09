@@ -6,7 +6,11 @@
 
 <p align="center"><img title="Маячня" alt="https://youtu.be/OFzqDatEvCo" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/dance.gif"><img title="Руханка «Шукання ікса тіпа по-Піфагорівськи»" alt="Теорема Піфагора" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-drawing.svg"  width="320"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-09_22-56-22.png"></p>
+<details>
+  <summary>«Ліричний відступ»</summary>
+  <p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-09_22-56-22.png"></p>
+</details>
+
 
 ## Вихідні дані
 
