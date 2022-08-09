@@ -60,5 +60,5 @@ P.S. зображення вищезгаданої структури у виг�
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/collage.jpg">
 </p>
 <p align="center">
-<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"></a>
+<a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/diagram.png" title="Руханка «Човниковий біг від уточнення до видозміни за замовчуванням»"></a>
 </p>
