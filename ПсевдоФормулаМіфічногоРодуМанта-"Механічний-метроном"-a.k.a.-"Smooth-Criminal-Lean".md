@@ -82,3 +82,5 @@ P.S. зображення вищезгаданої структури у виг�
 + Touchdown
 
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/touchdown.png">
+
+> напиленим склом... натомість узбіччя...
