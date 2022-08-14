@@ -88,4 +88,7 @@ P.S. зображення вищезгаданої структури у виг�
 <summary>Event bubbling</summary>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Event_bubbling.jpg">
 </details>
+<details>
+<summary>Goal</summary>
+</details>
 
