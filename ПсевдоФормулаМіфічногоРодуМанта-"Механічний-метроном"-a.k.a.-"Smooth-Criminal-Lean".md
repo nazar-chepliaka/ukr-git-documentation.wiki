@@ -84,5 +84,8 @@ P.S. зображення вищезгаданої структури у виг�
 <q><cite>напиленим склом... натомість узбіччя...</cite></q><br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/touchdown.png">
 </details>
-
+<details>
+<summary>Event bubbling</summary>
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Event_bubbling.jpg">
+</details>
 
