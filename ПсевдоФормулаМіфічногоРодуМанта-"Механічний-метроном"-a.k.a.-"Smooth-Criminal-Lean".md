@@ -78,6 +78,7 @@ P.S. зображення вищезгаданої структури у виг�
 Навіяний в тому, що сам людям зичиш...<br>
 Шукаєш, знаходиш і губиш в обличчях<br>
 відбитих уявлень, з глибин протиріччя.</cite></q>
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/image001.jpg">
 </details>
 <details>
 <summary>Touchdown</summary>
