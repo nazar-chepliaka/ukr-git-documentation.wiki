@@ -77,7 +77,7 @@ P.S. зображення вищезгаданої структури у виг�
 Раптова можливість для впливу на імідж<br>
 Навіяний в тому, що сам людям зичиш...<br>
 Шукаєш, знаходиш і губиш в обличчях<br>
-відбитих уявлень, з глибин протиріччя.</cite></q>
+відбитих уявлень, з глибин протиріччя.</cite></q><br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/image001.jpg">
 </details>
 <details>
