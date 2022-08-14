@@ -71,16 +71,18 @@ P.S. зображення вищезгаданої структури у виг�
 
 ## Todo
 
-+ Bob and wheel
-
-> Кіпіш...<br>
-> Раптова можливість для впливу на імідж<br>
-> Навіяний в тому, що сам людям зичиш...<br>
-> Шукаєш, знаходиш і губиш в обличчях<br>
-> відбитих уявлень, з глибин протиріччя.<br>
-
-+ Touchdown
-
+<details>
+<summary>Bob and wheel</summary>
+<br><q><cite>Кіпіш...<br>
+Раптова можливість для впливу на імідж<br>
+Навіяний в тому, що сам людям зичиш...<br>
+Шукаєш, знаходиш і губиш в обличчях<br>
+відбитих уявлень, з глибин протиріччя.</cite></q>
+</details>
+<details>
+<summary>Touchdown</summary>
+<q><cite>напиленим склом... натомість узбіччя...</cite></q><br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/touchdown.png">
+</details>
 
-> напиленим склом... натомість узбіччя...
+
