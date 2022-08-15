@@ -89,5 +89,6 @@ P.S. зображення вищезгаданої структури у виг�
 </details>
 <details>
 <summary>Goal</summary>
++ <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-15_12-26-51.png">
 </details>
 
