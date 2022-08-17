@@ -89,6 +89,28 @@ P.S. зображення вищезгаданої структури у виг�
 </details>
 <details>
 <summary>Goal</summary>
-+ <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-15_12-26-51.png">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-15_12-26-51.png">
+<table role="table">
+<thead>
+<tr>
+<th align="right">Сліпуче різномаїття</th>
+<th align="center"><a href="https://uk.wikipedia.org/wiki/Наукове_моделювання" rel="nofollow">Наукове моделювання</a></th>
+<th align="left">Спектр можливостей</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="right"><a href="https://uk.wikipedia.org/wiki/Інформація" rel="nofollow">Інформація</a></td>
+<td align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/Light_dispersion_conceptual_waves.gif"></td>
+<td align="left"><a href="https://uk.wikipedia.org/wiki/Науково-прикладний_результат" rel="nofollow">Науково-прикладний результат</a></td>
+</tr>
+<tr>
+<td align="right"><a href="https://uk.wikipedia.org/wiki/Ефект_контрасту" rel="nofollow">Ефект контрасту</a></td>
+<td align="center"><a href="https://uk.wikipedia.org/wiki/Класифікація" rel="nofollow">Класифікація</a></td>
+<td align="left"><a href="https://uk.wikipedia.org/wiki/Уніфікація" rel="nofollow">Уніфікація</a></td>
+</tr>
+</tbody>
+</table>
+
 </details>
 
