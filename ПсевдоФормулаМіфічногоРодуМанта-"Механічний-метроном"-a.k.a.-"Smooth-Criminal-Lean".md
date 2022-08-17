@@ -75,7 +75,7 @@ P.S. зображення вищезгаданої структури у виг�
 <summary>Bob and wheel</summary>
 <br><q><cite>Знаєш...<br>
 Це дещо таке, чого не позичиш...<br>
-Шукаєш, знаходиш і губиш в обличчях<br>
+Шукаєш, знаходиш та й губиш в обличчях<br>
 відбитих уявлень, з глибин протиріччя,<br>
 бо поглядам назви дають просторіччя...</cite></q><br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/image001.jpg">
