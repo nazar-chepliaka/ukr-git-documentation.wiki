@@ -77,7 +77,7 @@ P.S. зображення вищезгаданої структури у виг�
 Навіяний в тому, що сам людям зичиш...<br>
 Шукаєш, знаходиш і губиш в обличчях<br>
 відбитих уявлень, з глибин протиріччя,<br>
-де погляд у слово міня просторіччя...</cite></q><br>
+де погляду слово дає просторіччя...</cite></q><br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/image001.jpg">
 </details>
 <details>
