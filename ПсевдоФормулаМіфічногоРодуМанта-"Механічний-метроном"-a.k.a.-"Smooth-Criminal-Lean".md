@@ -51,7 +51,9 @@ P.S. зображення вищезгаданої структури у виг�
 </tr>
 </tbody>
 </table>
-<p>«Моніторинг інформації»</p>
+
+## Моніторинг, Моделювання та Симуляція
+
 <p><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
 
 <p align="center">
