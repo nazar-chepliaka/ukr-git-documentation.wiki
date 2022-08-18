@@ -30,6 +30,27 @@ A - умовне позначення [методологічно](https://uk.wi
 
 P.S. зображення вищезгаданої структури у вигляді "[Вавилонської](https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%B2%D0%B5%D0%B6%D0%B0) [піраміди](https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%80%D0%B0%D0%BC%D1%96%D0%B4%D0%B0_(%D0%B3%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D1%96%D1%8F)) задоволених [потреб](https://uk.wikipedia.org/wiki/%D0%9F%D1%96%D1%80%D0%B0%D0%BC%D1%96%D0%B4%D0%B0_%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1_%D0%90%D0%B1%D1%80%D0%B0%D0%B3%D0%B0%D0%BC%D0%B0_%D0%9C%D0%B0%D1%81%D0%BB%D0%BE%D1%83)" яка має [правильний трикутник](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D1%82%D1%80%D0%B8%D0%BA%D1%83%D1%82%D0%BD%D0%B8%D0%BA) серед бічних граней - не задача...
 
+<table role="table">
+<thead>
+<tr>
+<th align="right">Сліпуче різномаїття</th>
+<th align="center"><a href="https://uk.wikipedia.org/wiki/Наукове_моделювання" rel="nofollow">Наукове моделювання</a></th>
+<th align="left">Спектр можливостей</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="right"><a href="https://uk.wikipedia.org/wiki/Інформація" rel="nofollow">Інформація</a></td>
+<td align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/Light_dispersion_conceptual_waves.gif"></td>
+<td align="left"><a href="https://uk.wikipedia.org/wiki/Науково-прикладний_результат" rel="nofollow">Науково-прикладний результат</a></td>
+</tr>
+<tr>
+<td align="right"><a href="https://uk.wikipedia.org/wiki/Ефект_контрасту" rel="nofollow">Ефект контрасту</a></td>
+<td align="center"><a href="https://uk.wikipedia.org/wiki/Класифікація" rel="nofollow">Класифікація</a></td>
+<td align="left"><a href="https://uk.wikipedia.org/wiki/Уніфікація" rel="nofollow">Уніфікація</a></td>
+</tr>
+</tbody>
+</table>
 <p align="center">«Моніторинг інформації»</p>
 <p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"></p>
 <p align="center"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
@@ -69,49 +90,10 @@ P.S. зображення вищезгаданої структури у виг�
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/collage.jpg">
 </p>
 
-## Todo
+## Bob and wheel
 
-<details>
-<summary>Bob and wheel</summary>
 <br><q><cite>Знаєш...<br>
 Це дещо таке, чого не позичиш...<br>
 Шукаєш, знаходиш і губиш в обличчях<br>
 відбитих уявлень, з глибин протиріччя,<br>
 бо поглядам назви дають просторіччя...</cite></q><br>
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/image001.jpg">
-</details>
-<details>
-<summary>Touchdown</summary>
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/touchdown.png">
-</details>
-<details>
-<summary>Event bubbling</summary>
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Event_bubbling.jpg">
-</details>
-<details>
-<summary>Goal</summary>
-<img width="1" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-15_12-26-51.png">
-<table role="table">
-<thead>
-<tr>
-<th align="right">Сліпуче різномаїття</th>
-<th align="center"><a href="https://uk.wikipedia.org/wiki/Наукове_моделювання" rel="nofollow">Наукове моделювання</a></th>
-<th align="left">Спектр можливостей</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td align="right"><a href="https://uk.wikipedia.org/wiki/Інформація" rel="nofollow">Інформація</a></td>
-<td align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/Light_dispersion_conceptual_waves.gif"></td>
-<td align="left"><a href="https://uk.wikipedia.org/wiki/Науково-прикладний_результат" rel="nofollow">Науково-прикладний результат</a></td>
-</tr>
-<tr>
-<td align="right"><a href="https://uk.wikipedia.org/wiki/Ефект_контрасту" rel="nofollow">Ефект контрасту</a></td>
-<td align="center"><a href="https://uk.wikipedia.org/wiki/Класифікація" rel="nofollow">Класифікація</a></td>
-<td align="left"><a href="https://uk.wikipedia.org/wiki/Уніфікація" rel="nofollow">Уніфікація</a></td>
-</tr>
-</tbody>
-</table>
-
-</details>
-
