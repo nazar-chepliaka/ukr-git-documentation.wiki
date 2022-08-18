@@ -53,11 +53,6 @@ P.S. зображення вищезгаданої структури у виг�
 </table>
 <p>«Моніторинг інформації»</p>
 <p><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
-<p align="center"><img title="Ескіз. 2nd point of view: «Shawarma is getting ready»" alt="Ескіз. 2nd point of view: «Shawarma is getting ready»" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/imagery-sketch.svg" width="1"><img title="RESPECt + Екстернальний окіл циклоїдної луски" alt="Ескіз візуалізації" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-sketch.svg" width="1"></p>
-
-<p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png" width="1"></p>
-
-<p align="center"><img title="Вказівник" alt="Вказівник" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/reference.svg" width="1"></p>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
