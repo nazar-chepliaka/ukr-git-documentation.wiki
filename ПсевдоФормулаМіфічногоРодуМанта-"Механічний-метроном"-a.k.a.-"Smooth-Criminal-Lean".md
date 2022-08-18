@@ -51,18 +51,13 @@ P.S. зображення вищезгаданої структури у виг�
 </tr>
 </tbody>
 </table>
-<p align="center">«Моніторинг інформації»</p>
-<p align="center"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"></p>
-<p align="center"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
+<p>«Моніторинг інформації»</p>
+<p><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
 <p align="center"><img title="Ескіз. 2nd point of view: «Shawarma is getting ready»" alt="Ескіз. 2nd point of view: «Shawarma is getting ready»" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/imagery-sketch.svg" width="1"><img title="RESPECt + Екстернальний окіл циклоїдної луски" alt="Ескіз візуалізації" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/math-sketch.svg" width="1"></p>
-
-<p align="center"><a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"><img title="Інтерференційний візерунок «Piano»" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"></a></p>
 
 <p align="center"><img title="Сталактити" alt="Сталактити" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/cave.png" width="1"></p>
 
-<p align="center"><img title="Вказівник" alt="Вказівник" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/reference.svg" width="320"></p>
-
-<p align="center"><img title="This file is licensed under the Creative Commons https://en.wikipedia.org/wiki/en:Creative_Commons Attribution-Share Alike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/deed.en license." alt="https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png#/media/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/licensed.png"></p>
+<p align="center"><img title="Вказівник" alt="Вказівник" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/svg/reference.svg" width="1"></p>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
@@ -77,6 +72,8 @@ P.S. зображення вищезгаданої структури у виг�
 <p align="center">
 <a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/29_classical_music_memes_that_will_make_you_chuckle.jpeg"><img width="420" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/29_classical_music_memes_that_will_make_you_chuckle.jpeg"></a>
 </p>
+
+<p align="center"><a target="_blank" href="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"><img title="Інтерференційний візерунок «Piano»" alt="Приклад муару" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/collected.png"></a></p>
 
 ## Результат
 
@@ -97,3 +94,5 @@ P.S. зображення вищезгаданої структури у виг�
 Шукаєш, знаходиш і губиш в обличчях<br>
 відбитих уявлень, з глибин протиріччя,<br>
 бо поглядам назви дають просторіччя...</cite></q><br>
+
+<p align="center"><img title="This file is licensed under the Creative Commons https://en.wikipedia.org/wiki/en:Creative_Commons Attribution-Share Alike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/deed.en license." alt="https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png#/media/File:%D0%93%D1%80%D0%B0%D1%84%D1%96%D0%BA_%D0%B5%D1%84%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D1%96_%D1%80%D0%BE%D0%B7%D0%BF%D0%BE%D0%B4%D1%96%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D0%BD%D0%BD%D1%8F.png" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/graph/licensed.png"></p>
