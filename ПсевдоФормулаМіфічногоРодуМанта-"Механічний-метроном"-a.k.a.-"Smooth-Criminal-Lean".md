@@ -54,12 +54,14 @@ P.S. зображення вищезгаданої структури у виг�
 
 ## Моніторинг, Моделювання та Симуляція
 
-<p><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
+<p align="center"><img width="256" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-12-31.png"></p>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-19_10-25-09.png">
 </p>
-
+<p align="center">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/gif/8-cell-simple.gif">
+</p>
 <details>
   <summary><a target="_blank" href="https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D1%96%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0:%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%97">Категорії</a>: <a target="_blank" href="https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%90%D0%B1%D1%81%D1%83%D1%80%D0%B4%D0%B8%D0%B7%D0%BC">Абсурдизм</a> | <a target="_blank" href="https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9B%D0%BE%D0%B3%D1%96%D1%87%D0%BD%D1%96_%D1%85%D0%B8%D0%B1%D0%B8">Логічні хиби</a> | <a target="_blank" href="https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%9B%D1%96%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%96_%D0%BD%D0%B0%D0%BF%D1%80%D1%8F%D0%BC%D0%B8">Літературні напрями</a></summary>
   <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-07-22_10-55-36.png">
