@@ -47,7 +47,7 @@ P.S. зображення вищезгаданої структури у виг�
 </tr>
 <tr>
 <td align="right"><a href="https://uk.wikipedia.org/wiki/Ефект_контрасту" rel="nofollow">Ефект контрасту</a></td>
-<td align="center"><a href="https://uk.wikipedia.org/wiki/Класифікація" rel="nofollow">Класифікація</a></td>
+<td align="center"><a href="https://uk.wikipedia.org/wiki/Категорія:Класифікація" rel="nofollow">Класифікація</a></td>
 <td align="left"><a href="https://uk.wikipedia.org/wiki/Уніфікація" rel="nofollow">Уніфікація</a></td>
 </tr>
 </tbody>
