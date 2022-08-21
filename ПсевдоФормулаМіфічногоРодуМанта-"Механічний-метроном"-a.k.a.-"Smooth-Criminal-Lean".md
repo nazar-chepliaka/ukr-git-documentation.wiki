@@ -102,6 +102,10 @@ P.S. зображення вищезгаданої структури у виг�
 ## END
 [Циклоїдна](https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D1%8F:%D0%A5%D0%B0%D1%80%D1%87%D0%BE%D0%B2%D0%B0_%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D1%96%D0%BD%D0%BA%D0%B0) луска [плітки](https://uk.wikipedia.org/wiki/%D0%9F%D0%BB%D1%96%D1%82%D0%BA%D0%B8) [звичайної](https://uk.wikipedia.org/wiki/%D0%97%D0%B2%D0%B8%D1%87%D0%B0%D0%B9) (Rutilus rutilus).<br>
 <img width="400" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/photo_2022-08-21_21-37-52.jpg">
-## To be continued
-Флорентійська мозаїка Натюрморт з мушлями.<br>
+
+<details>
+  <summary>To be continued...</summary>
+  Флорентійська мозаїка Натюрморт з мушлями.<br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Pietra_dura_Hofburg_002.jpg"><img height="275" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/chart/Figure_Ishikava_Charts.jpg">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-21_22-26-29.png">
+</details>
