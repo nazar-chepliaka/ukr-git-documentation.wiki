@@ -107,6 +107,6 @@ P.S. зображення вищезгаданої структури у виг�
   <summary>To be continued...</summary>
   Флорентійська мозаїка Натюрморт з мушлями.<br>
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Pietra_dura_Hofburg_002.jpg"><img height="275" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/chart/Figure_Ishikava_Charts.jpg">
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-21_22-26-29.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Screenshot_from_2022-08-21_22-37-58.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Screenshot_from_2022-08-17_21-00-04.png">
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot_from_2022-08-21_22-26-29.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Screenshot_from_2022-08-21_22-41-35.png"><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Screenshot_from_2022-08-17_21-00-04.png">
 
 </details>
