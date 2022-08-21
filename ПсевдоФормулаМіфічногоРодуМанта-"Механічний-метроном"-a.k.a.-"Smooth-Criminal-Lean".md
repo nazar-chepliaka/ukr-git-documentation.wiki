@@ -101,3 +101,6 @@ P.S. зображення вищезгаданої структури у виг�
 
 ## The end...
 <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/photo_2022-08-21_21-37-52.jpg">
+
+## To be continued
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/Pietra_dura_Hofburg_002.jpg">
