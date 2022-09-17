@@ -19,16 +19,17 @@
          - [Множина художніх образів](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D0%BE%D1%82%D0%B0%D1%86%D1%96%D1%8F) обмежена доступними офіційними виданнями ([Згідно](https://uk.wikipedia.org/wiki/HMI) [з](https://uk.wikipedia.org/wiki/%D0%90%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B5_%D0%B7%D0%B0%D0%B1%D0%B5%D0%B7%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D1%8F) [ДСТУ](https://uk.wikipedia.org/wiki/%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BF%D0%B0%D1%80%D0%B0%D1%82) [<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Untitled.png" height="16">](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D1%82%D0%B5%D0%B6_(%D1%96%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0)) [3017](https://uk.wikipedia.org/wiki/%D0%9E%D1%84%D1%96%D1%86%D1%96%D0%B9%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8%D0%B9_%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8C)[:](https://uk.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D0%BC%D1%96%D1%81%D1%96%D1%8F)[2015](https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%B0_%D0%A2%D1%8E%D1%80%D1%96%D0%BD%D0%B3%D0%B0));
          - [Множина](https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%BF%D0%B0%D0%B2%D1%83%D1%82%D0%B8%D0%BD%D0%B0) [похідних слів](https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BB%D0%B5%D1%81%D0%BA%D0%BE%D0%BF%D1%96%D1%8F) [обмежена](https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B1%D1%96%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%BA%D0%B0) [загальновизнаними соціолектами](https://uk.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%BE%D0%B1%D0%BA%D0%B0_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D1%97_%D0%BC%D0%BE%D0%B2%D0%B8);
 
-> © _«Thoughts are the vocabulary of the brain, feelings are the vocabulary of your body. How think and how you feel creates your state of being.»_
-
-> _«You can never understand everything. But, you should push yourself to understand the system.»_ © - Ryan Dahl (Creator of Node JS)
-
-<hr></hr>
-
+```Markdown
+© «Thoughts are the vocabulary of the brain, feelings are the vocabulary of your body. How think and how you feel creates your state of being.»
+```
 <p id="exp">
 <a href="https://uk.wikipedia.org/wiki/%D0%9C%D0%B5%D1%88%D0%B0%D0%BF">Фіоритура</a> <del>//<a href="https://uk.wikipedia.org/wiki/Канбан_(розробка)">lies in applying</a>\\</del> <sup><a href="https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%BE%D1%88%D0%BE%D0%B2%D0%B0_%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8F"><2</a></sup><a href="https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%82%D0%BA%D0%B0-22_(%D0%BB%D0%BE%D0%B3%D1%96%D0%BA%D0%B0)">і</a><sup><a href="https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D1%96%D1%87%D0%BD%D0%B5_%D1%80%D1%96%D1%88%D0%B5%D0%BD%D0%BD%D1%8F">2></a></sup> <a href="https://uk.wikipedia.org/wiki/%D0%9B%D1%96%D0%BD%D0%B3%D0%B2%D1%96%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0_%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B0">її</a> <a href="https://uk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D1%96%D1%81%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%BD%D1%8F)">лаштунки</a><a href="https://youtu.be/kt3jPiUs5MM"><s>..</s></a> <img class="emoji" alt="leftwards_arrow_with_hook" height="20" width="20" src="https://github.githubassets.com/images/icons/emoji/unicode/21a9.png">
 </p>
-<hr></hr>
+
+```Markdown
+«You can never understand everything. But, you should push yourself to understand the system.» © - Ryan Dahl (Creator of Node JS)
+```
+
 <p>
 <img title="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" alt="Автор: Карл Аксель Магнус Ліндман - http://runeberg.org/nordflor/501.html, Суспільне надбання (Public Domain), https://commons.wikimedia.org/w/index.php?curid=385784" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/images/1.jpg" width="420">
 </p>
