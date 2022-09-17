@@ -21,6 +21,8 @@
 
 > © _«Thoughts are the vocabulary of the brain, feelings are the vocabulary of your body. How think and how you feel creates your state of being.»_
 
+> _«You can never understand everything. But, you should push yourself to understand the system.»_ © - Ryan Dahl (Creator of Node JS)
+
 <hr></hr>
 
 <p id="exp">
