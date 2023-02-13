@@ -1,4 +1,4 @@
-11.02.2023
+:calendar: 11.02.2023
 
 <table>
 <tr>
@@ -21,5 +21,5 @@ https://zakon.rada.gov.ua/laws/show/4651-17#Text <br>
 
 {Частина перша статті 214 із змінами, внесеними згідно із Законами [№ 2213-VIII від 16.11.2017](https://zakon.rada.gov.ua/laws/show/2213-19#n54), [№ 2617-VIII від 22.11.2018](https://zakon.rada.gov.ua/laws/show/2617-19#n566)}
 <br><br>
-13.02.2023
+:calendar: 13.02.2023
 > тішина...
