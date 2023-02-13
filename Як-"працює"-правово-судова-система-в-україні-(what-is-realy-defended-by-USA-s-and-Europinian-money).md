@@ -1,5 +1,14 @@
 11.02.2023
 
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/d535f114cc0fdd0bb55fa133f2ab829282545a37/assets/hospitals-standart/photo_2023-02-11_17-55-31.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/d535f114cc0fdd0bb55fa133f2ab829282545a37/assets/hospitals-standart/photo_2023-02-11_17-55-31.jpg"></td>
+</tr>
+</table>
+
+
+
 https://zakon.rada.gov.ua/laws/show/4651-17#Text <br>
 Розділ III<br>
 ДОСУДОВЕ РОЗСЛІДУВАННЯ<br>
