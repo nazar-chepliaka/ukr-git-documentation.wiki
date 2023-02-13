@@ -26,4 +26,4 @@ https://zakon.rada.gov.ua/laws/show/4651-17#Text <br>
 
 <br><br>
 :calendar: 13.02.2023
-> just another day...
+> just another day... but а що ж я там зазначив?
