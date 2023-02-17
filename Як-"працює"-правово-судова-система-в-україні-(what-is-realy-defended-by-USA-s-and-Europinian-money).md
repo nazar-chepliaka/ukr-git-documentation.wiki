@@ -90,3 +90,9 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 :calendar: 16.02.2023
 
 > just another day...
+
+
+<br><br>
+:calendar: 17.02.2023
+
+> https://uk.wikipedia.org/wiki/Теорія_суспільного_договору - not applicable to Ukrainian realities... and... its just another day...
