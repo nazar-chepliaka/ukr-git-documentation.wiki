@@ -95,4 +95,5 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <br><br>
 :calendar: 17.02.2023
 
-> https://uk.wikipedia.org/wiki/Теорія_суспільного_договору - not applicable to Ukrainian realities... and... its just another day...
+> https://uk.wikipedia.org/wiki/Теорія_суспільного_договору - not applicable to Ukrainian realities... and... its just another day... 
+> 19:01 police had called me to ask about details.  
