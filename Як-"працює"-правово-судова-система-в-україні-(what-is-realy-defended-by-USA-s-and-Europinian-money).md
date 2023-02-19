@@ -74,6 +74,8 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 
 <s><b>Стаття 63.</b> Особа не несе відповідальності за відмову давати показання або пояснення щодо себе, членів сім'ї чи близьких родичів, коло яких визначається законом.</s> <u><b>Я НЕ МАЗАХІСТ, І МЕНЕ ВЖЕ (ЗА 26 РОКІВ) ЗАЇБАВ ЦЕЙ САДІЗМ З БОКУ ТИХ ЧАШЕЧКОВИХ ЧЛЕНІВ!!! ВОНИ МАЮТЬ ОТРИМАТИ ХОЧАБ ЯКЕСЬ ВМІНЯЄМЕ (ВІДПОВІДНЕ) ПОКАРАННЯ!!!</b></u>
 
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/331049666_568080548673379_3470422013545672721_n.jpg">
+
 <br><br>
 :calendar: 14.02.2023
 
@@ -98,3 +100,15 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 > https://uk.wikipedia.org/wiki/Теорія_суспільного_договору - not applicable to Ukrainian realities... and... its just another day... 
 
 > :clock7: 19:01 police officer called me to find out more details.  
+
+
+<br><br>
+:calendar: 18.02.2023
+
+> just another day...
+
+
+<br><br>
+:calendar: 19.02.2023
+
+> Сходив у Кропивницький відділ поліції ГУНП України в Кіровоградській області з метою уточнити чим можу допомогти в розкритті вчинених злочинів. Отримав пораду прийти завтра (20.02.2023), назватись і уточнити виконавця.
