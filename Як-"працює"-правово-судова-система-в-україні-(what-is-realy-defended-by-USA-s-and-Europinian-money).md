@@ -158,4 +158,11 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <br><br>
 :calendar: 26.02.2023
 
-> Я знач стараюсь по [принципу добросовісності](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF_%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D1%96%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%96) все робити, а у відповідь оце все...
+> Я знач стараюсь по [принципу добросовісності](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF_%D0%B4%D0%BE%D0%B1%D1%80%D0%BE%D1%81%D0%BE%D0%B2%D1%96%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%96) все робити, а у відповідь оце: https://zakon.rada.gov.ua/laws/show/2617-19/ (сторінка на якій не завантажується текст документу). Скріни "Bug/Defect Report"-у нижче: 
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-51-13.png"></td>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-52-16.png"></td>
+</tr>
+</table>
