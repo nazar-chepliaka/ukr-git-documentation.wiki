@@ -166,3 +166,12 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-52-16.png"></td>
 </tr>
 </table>
+
+> Може хоч [Кропивницький місцевий центр з надання безоплатної вторинної правової допомоги](https://legalaid.gov.ua/tsentry/kropyvnytskyj-mistsevyj-tsentr-z-nadannya-bezoplatnoyi-vtorynnoyi-pravovoyi-dopomogy/) допоможе...
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-58-36.png"></td>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-58-55.png"></td>
+</tr>
+</table>
