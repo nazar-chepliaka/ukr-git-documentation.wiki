@@ -189,7 +189,7 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <br><br>
 :calendar: 27.02.2023
 
-> Надійшла відповідь на "Bug/Defect Report"
+> Надійшла відповідь на вищезгаданий "Bug/Defect Report".
 
 
 <details>
