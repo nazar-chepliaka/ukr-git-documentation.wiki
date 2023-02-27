@@ -74,7 +74,11 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 
 <s><b>Стаття 63.</b> Особа не несе відповідальності за відмову давати показання або пояснення щодо себе, членів сім'ї чи близьких родичів, коло яких визначається законом.</s> <u><b>Я НЕ МАЗАХІСТ, І МЕНЕ ВЖЕ (ЗА 26 РОКІВ) ЗА**БАВ ЦЕЙ САДІЗМ З БОКУ ТИХ ЧАШЕЧКОВИХ ЧЛЕНІВ!!! ВОНИ МАЮТЬ ОТРИМАТИ ХОЧАБ ЯКЕСЬ ВМІНЯЄМЕ (ВІДПОВІДНЕ) ПОКАРАННЯ!!!</b></u>
 
-<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/331049666_568080548673379_3470422013545672721_n.jpg">
+<details>
+  <summary>Мем по темі.</summary>
+  <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/meme/331049666_568080548673379_3470422013545672721_n.jpg">
+</details>
+
 
 <br><br>
 :calendar: 14.02.2023
