@@ -175,3 +175,13 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-26%2018-58-55.png"></td>
 </tr>
 </table>
+
+
+<br><br>
+:calendar: 27.02.2023
+
+> Надійшла відповідь на "Bug/Defect Report"
+
+<img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/screenshots/Screenshot%20from%202023-02-27%2017-50-29.png">
+
+> :clock230: 14:39 Передзвонили з Кропивницького місцевого центру з надання безоплатної вторинної правової допомоги, надали інструкції необхідні для отримання допомоги.
