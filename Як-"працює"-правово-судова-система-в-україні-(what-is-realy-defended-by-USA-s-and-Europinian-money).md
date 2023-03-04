@@ -198,4 +198,17 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 </details>
 
 
-> :clock230: 14:39 Передзвонили з Кропивницького місцевого центру з надання безоплатної вторинної правової допомоги, надали інструкції необхідні для отримання допомоги.
+> :clock230: 14:39 Передзвонили з [Кропивницького місцевого центру з надання безоплатної вторинної правової допомоги](https://legalaid.gov.ua/tsentry/kropyvnytskyj-mistsevyj-tsentr-z-nadannya-bezoplatnoyi-vtorynnoyi-pravovoyi-dopomogy/), надали інструкції необхідні для отримання допомоги.
+
+<br><br>
+
+:calendar: 04.03.2023
+
+> :clock1230: 12:26 Спробував написати заяву відповідно до порад [Кропивницького місцевого центру з надання безоплатної вторинної правової допомоги](https://legalaid.gov.ua/tsentry/kropyvnytskyj-mistsevyj-tsentr-z-nadannya-bezoplatnoyi-vtorynnoyi-pravovoyi-dopomogy/), але деякі моменти було пропущено через мій цитата: "незрозумілий почерк". Можливо доведеться зробити друкованим варіантом. Але поки так...
+
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-04_13-02-02.jpg"></td>
+<td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-04_13-02-04.jpg"></td>
+</tr>
+</table>
