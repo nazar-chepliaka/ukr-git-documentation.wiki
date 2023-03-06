@@ -233,7 +233,7 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 
 
 <details>
-  <summary>Один з варіантів розгадки. (Продемонстрований план дій)</summary>
+  <summary>Один з варіантів розгадки. (Продемонстрований план дій з номерками)</summary>
   <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-06_21-56-27.jpg">
 </details>
 
