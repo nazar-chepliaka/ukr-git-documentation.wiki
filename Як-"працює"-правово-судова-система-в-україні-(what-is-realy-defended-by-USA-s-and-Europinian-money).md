@@ -212,3 +212,21 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 <td><img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-04_13-02-04.jpg"></td>
 </tr>
 </table>
+
+<br><br>
+
+:calendar: 06.03.2023
+
+> Схоже що, в принципі, як не дивно, таки вистачило.
+
+<details>
+  <summary>Показати як виглядав перший талон цього "блогу"?</summary>
+  <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-06_21-46-01.jpg">
+</details>
+
+<details>
+  <summary>Показати як виглядає другий?</summary>
+  <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-06_21-46-04.jpg">
+</details>
+
+> Чому так - майже загадка..)
