@@ -237,3 +237,8 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
   <img src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-06_21-56-27.jpg">
 </details>
 
+:calendar: 10.03.2023
+
+> План подальших дій:
+> + поїхати в лікарню чекнути можливість отримати доки про те, що її працівники халатні.
+> + чекнути можливість отримати в свідки лікаря який оперував один з наслідків турботливого виховання.
