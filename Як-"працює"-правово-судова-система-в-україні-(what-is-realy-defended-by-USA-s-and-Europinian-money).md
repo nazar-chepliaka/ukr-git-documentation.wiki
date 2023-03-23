@@ -245,4 +245,8 @@ https://zakon.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80#Text
 > + понадіятись що попередні дзвінки зі спробами викликів і виклики нашої кропивницької героїчної поліції не видалились.
 > + <img width="380" src="https://raw.githubusercontent.com/nazar-chepliaka/ukr-git-documentation/main/assets/pictures/photo_2023-03-10_11-45-53.jpg">
  
+:calendar: 11.03.2023-12.03.2023
+
+> Вночі розбив вікно і за участі поліції (Філіпчик О.О. та Ватамнюк І.В.) був відправлений на лікування яке досі триває.
+
 
